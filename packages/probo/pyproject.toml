@@ -14,7 +14,7 @@ dependencies = [
 [project.optional-dependencies]
 # Inspect talks to Ollama through its OpenAI-compatible API and needs this client for it.
 ollama = [
-    "openai>=2",
+    "openai>=3.57.0",
 ]
 
 [project.scripts]
