@@ -7,7 +7,7 @@ license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE"]
 requires-python = ">=3.11"
 dependencies = [
-    "inspect-ai==0.3.289",
+    "inspect-ai==0.3.292",
     "pydantic>=2.13",
 ]
 
